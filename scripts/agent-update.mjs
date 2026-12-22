@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { resolveArticleImage } from "./image-resolver.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -183,6 +184,11 @@ async function main() {
     if (!cleanSlug || existingSlugs.has(cleanSlug)) continue;
     existingSlugs.add(cleanSlug);
 
+    const resolvedImage = await resolveArticleImage({
+      ...item,
+      imageUrl: typeof item.imageUrl === "string" && /^https?:\/\//i.test(item.imageUrl) ? item.imageUrl : ""
+    });
+
     store.articles.unshift({
       id: `${cleanSlug}-${Date.now()}`,
       slug: cleanSlug,
@@ -200,7 +206,7 @@ async function main() {
       readingTime: "3 min read",
       sourceName: "PulseWire AI Editorial",
       sourceUrl: "",
-      imageUrl: typeof item.imageUrl === "string" && /^https?:\/\//i.test(item.imageUrl) ? item.imageUrl : "",
+      imageUrl: resolvedImage,
       summary: item.summary,
       keyTakeaways: Array.isArray(item.keyTakeaways) ? item.keyTakeaways : [],
       body: Array.isArray(item.body) ? item.body : [item.summary]
