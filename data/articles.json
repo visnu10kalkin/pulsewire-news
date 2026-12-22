@@ -1,0 +1,237 @@
+{
+  "lastAgentRun": "2026-12-22T06:30:00Z",
+  "articles": [
+    {
+      "id": "india-semiconductor-corridor-2026",
+      "slug": "india-launches-next-gen-semiconductor-manufacturing-corridor",
+      "title": "India Unveils $12B Semiconductor & AI Hardware Corridor Across Three States",
+      "seoTitle": "India Launches $12B Semiconductor & AI Hardware Corridor",
+      "seoDescription": "India announces a $12 billion semiconductor and AI hardware manufacturing corridor spanning Gujarat, Tamil Nadu, and Karnataka to boost global chip supply.",
+      "keywords": ["India semiconductor", "AI hardware India", "chip manufacturing", "Make in India tech"],
+      "category": "India",
+      "editions": ["india", "global"],
+      "featured": true,
+      "breaking": true,
+      "author": "PulseWire India Desk",
+      "publishedAt": "2026-12-22T05:45:00Z",
+      "updatedAt": "2026-12-22T06:15:00Z",
+      "readingTime": "4 min read",
+      "sourceName": "PulseWire Editorial",
+      "sourceUrl": "",
+      "summary": "New federal incentives target 3nm packaging, power electronics, and domestic AI accelerator assembly by 2028.",
+      "keyTakeaways": [
+        "Three dedicated fabrication and OSAT clusters approved with fast-track grid power and water allocation.",
+        "Global equipment suppliers commit to joint R&D labs with IIT Madras and IISc Bengaluru.",
+        "Export-oriented chip packaging expected to add 85,000 specialized engineering roles."
+      ],
+      "body": [
+        "India has formally cleared a $12 billion Semiconductor and AI Hardware Corridor linking industrial clusters in Gujarat, Tamil Nadu, and Karnataka. The initiative expands existing fabrication subsidies to cover advanced chiplet packaging, silicon carbide power devices, and domestic server assembly.",
+        "Officials stated that dedicated renewable energy microgrids and ultra-pure water pipelines have already broken ground at two sites, removing the infrastructure bottlenecks that historically slowed fab timelines. Industry consortia from Japan, Taiwan, and the United States will co-invest in tooling and workforce certification.",
+        "Market analysts note that positioning India as a resilient packaging and testing hub complements East Asian foundries while giving global cloud providers a diversified supply chain for AI inference hardware."
+      ]
+    },
+    {
+      "id": "india-australia-t20-thriller-2026",
+      "slug": "india-clinches-t20-series-win-over-australia-in-high-scoring-clash",
+      "title": "India Clinches T20 Series Over Australia After Death-Overs Bowling Masterclass",
+      "seoTitle": "India Beats Australia by 16 Runs to Clinch T20 Series",
+      "seoDescription": "India defends 194 against Australia with disciplined death-overs yorkers and sharp fielding to seal the T20 international series.",
+      "keywords": ["India vs Australia T20", "Indian cricket news", "T20 series result", "cricket highlights"],
+      "category": "Cricket",
+      "editions": ["india", "global"],
+      "featured": true,
+      "breaking": false,
+      "author": "PulseWire Cricket Desk",
+      "publishedAt": "2026-12-22T04:30:00Z",
+      "updatedAt": "2026-12-22T04:30:00Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire Sports",
+      "sourceUrl": "",
+      "summary": "A blistering 78-run opening stand and four wickets in the final three overs sealed a 16-run victory for India.",
+      "keyTakeaways": [
+        "India posted 194/5 on a batting-friendly surface thanks to aggressive powerplay hitting.",
+        "Australia stayed ahead of the required rate until the 17th over before losing three quick wickets.",
+        "Left-arm pace variations at the death conceded only 14 runs in the final two overs."
+      ],
+      "body": [
+        "India sealed the T20 international series with a composed 16-run victory over Australia, turning a tense chase in the final three overs through relentless yorkers and sharp boundary catching.",
+        "After being asked to bat first, India's openers raced to 66 without loss inside the powerplay, punishing anything short on a true pitch. Middle-order acceleration kept the scoreboard ticking past 190 despite a brief squeeze from Australia's wrist spinners.",
+        "In reply, Australia's top order threatened to run away with the chase at 142/3 in the 15th over. However, India's pace attack mixed slower bouncers with wide yorkers, triggering a collapse of five wickets for 36 runs to close out the series."
+      ]
+    },
+    {
+      "id": "us-eu-clean-grid-accord-2026",
+      "slug": "us-and-eu-sign-transatlantic-grid-modernization-and-ai-energy-accord",
+      "title": "US and EU Sign Transatlantic Grid Modernization & AI Energy Accord",
+      "seoTitle": "US & EU Sign Transatlantic Grid & AI Energy Accord",
+      "seoDescription": "Washington and Brussels agree on shared standards for high-voltage interconnectors, nuclear SMR licensing, and AI data center power efficiency.",
+      "keywords": ["US EU energy accord", "AI data center power", "transatlantic policy", "clean grid"],
+      "category": "US & Europe",
+      "editions": ["west", "global"],
+      "featured": true,
+      "breaking": true,
+      "author": "PulseWire Washington & Brussels",
+      "publishedAt": "2026-12-22T05:15:00Z",
+      "updatedAt": "2026-12-22T06:00:00Z",
+      "readingTime": "4 min read",
+      "sourceName": "PulseWire Editorial",
+      "sourceUrl": "",
+      "summary": "New regulatory alignment aims to cut transformer lead times in half and standardize clean power procurement for hyperscale compute.",
+      "keyTakeaways": [
+        "Joint procurement pool established for high-voltage direct current (HVDC) cables and step-up transformers.",
+        "Mutual recognition of small modular reactor (SMR) safety reviews to accelerate approvals.",
+        "Data centers above 50MW will report hourly carbon-free energy matching starting next year."
+      ],
+      "body": [
+        "Energy ministers from the United States and the European Union signed a sweeping Grid Modernization Accord aimed at solving the biggest bottleneck facing both reindustrialization and artificial intelligence: transmission capacity.",
+        "Under the framework, utilities on both sides of the Atlantic will pool orders for critical grid hardware, reducing transformer wait times that have stretched beyond 30 months. The pact also harmonizes safety review documentation for next-generation small modular reactors.",
+        "Energy-sector equities rallied in New York and Frankfurt following the announcement, with grid equipment manufacturers and clean baseload developers leading gains."
+      ]
+    },
+    {
+      "id": "premier-league-title-race-arsenal-liverpool-2026",
+      "slug": "arsenal-and-liverpool-share-points-in-ferocious-premier-league-draw",
+      "title": "Arsenal and Liverpool Share Points in Ferocious 2-2 Premier League Clash",
+      "seoTitle": "Arsenal 2-2 Liverpool: Premier League Title Race Stays Wide Open",
+      "seoDescription": "Arsenal and Liverpool trade goals in a high-intensity 2-2 Premier League draw at the Emirates, keeping the top of the table separated by two points.",
+      "keywords": ["Arsenal vs Liverpool", "Premier League", "EPL title race", "football news"],
+      "category": "Football",
+      "editions": ["west", "india", "global"],
+      "featured": true,
+      "breaking": false,
+      "author": "PulseWire Football Desk",
+      "publishedAt": "2026-12-22T03:50:00Z",
+      "updatedAt": "2026-12-22T03:50:00Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire Sports",
+      "sourceUrl": "",
+      "summary": "A late equalizer from open play denied Arsenal all three points in a tactical battle at the Emirates.",
+      "keyTakeaways": [
+        "Both sides pressed aggressively from the opening whistle, producing 29 combined shots.",
+        "Set-piece precision gave Arsenal a 2-1 halftime lead before Liverpool's bench changed the tempo.",
+        "The draw leaves the top three clubs separated by just two points heading into the festive fixtures."
+      ],
+      "body": [
+        "The Premier League title race remains on a knife-edge after Arsenal and Liverpool played out a breathless 2-2 draw at the Emirates Stadium.",
+        "Arsenal struck first from a rehearsed corner routine before Liverpool hit back via a rapid counterattack down the right flank. The hosts reclaimed the advantage just before the interval with a clinical near-post finish.",
+        "Liverpool's second-half tactical shift into a double pivot tilted territorial control, culminating in a composed 81st-minute equalizer that keeps both clubs firmly in championship contention."
+      ]
+    },
+    {
+      "id": "nba-lakers-celtics-overtime-2026",
+      "slug": "lakers-edge-celtics-in-overtime-classic-as-western-conference-tightens",
+      "title": "Lakers Edge Celtics 118-114 in Overtime Classic as Playoff Race Tightens",
+      "seoTitle": "Lakers Beat Celtics 118-114 in OT: NBA Recap & Highlights",
+      "seoDescription": "Los Angeles outlasts Boston 118-114 in overtime behind clutch perimeter defense and late three-point shooting in a marquee NBA matchup.",
+      "keywords": ["Lakers vs Celtics", "NBA scores", "US sports news", "basketball highlights"],
+      "category": "US Sports",
+      "editions": ["west", "global"],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire US Sports",
+      "publishedAt": "2026-12-22T04:10:00Z",
+      "updatedAt": "2026-12-22T04:10:00Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire Sports",
+      "sourceUrl": "",
+      "summary": "Clutch fourth-quarter stops and a 9-2 overtime run gave Los Angeles a statement road win in Boston.",
+      "keyTakeaways": [
+        "Six lead changes in the final four minutes of regulation forced an extra period.",
+        "Los Angeles held Boston to 1-of-8 shooting from beyond the arc in overtime.",
+        "Both franchises remain top-four seeds in their respective conferences."
+      ],
+      "body": [
+        "In a game that carried a postseason atmosphere from tip-off, the Los Angeles Lakers outlasted the Boston Celtics 118-114 in overtime.",
+        "Boston built a 10-point cushion early in the third quarter through crisp ball movement, but Los Angeles answered with a switch-heavy defensive lineup that disrupted driving lanes and forced turnovers.",
+        "After trading clutch jumpers in the final minute of regulation, the Lakers opened overtime on a decisive 9-2 run to secure one of their strongest road victories of the season."
+      ]
+    },
+    {
+      "id": "global-central-banks-digital-settlement-2026",
+      "slug": "central-banks-complete-cross-border-instant-settlement-pilot",
+      "title": "Global Central Banks Complete Cross-Border Instant Settlement Pilot",
+      "seoTitle": "Central Banks Complete Instant Cross-Border Settlement Pilot",
+      "seoDescription": "Major central banks across Asia, Europe, and North America successfully test sub-10-second cross-border wholesale payments.",
+      "keywords": ["cross-border payments", "central bank settlement", "global finance", "fintech news"],
+      "category": "Business",
+      "editions": ["india", "west", "global"],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire Markets Desk",
+      "publishedAt": "2026-12-22T02:40:00Z",
+      "updatedAt": "2026-12-22T02:40:00Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire Markets",
+      "sourceUrl": "",
+      "summary": "Commercial banks settled multi-currency trade invoices in under 10 seconds with 40% lower liquidity overhead.",
+      "keyTakeaways": [
+        "Pilot linked real-time payment rails across Singapore, India, Frankfurt, London, and New York.",
+        "FX settlement risk dropped significantly using atomic PvP (payment-versus-payment) clearing.",
+        "Commercial rollout for corporate treasury corridors is slated for mid-2027."
+      ],
+      "body": [
+        "A coalition of central banks and commercial clearing institutions has concluded a six-month pilot demonstrating sub-10-second cross-border wholesale settlement across five major currency zones.",
+        "By connecting domestic instant payment rails through a unified atomic settlement layer, participating banks eliminated multi-day correspondent delays and reduced trapped nostro/vostro liquidity by roughly 40 percent.",
+        "Trade finance groups welcomed the results, noting that small and mid-sized exporters stand to benefit most from lower FX spreads and predictable same-minute settlement."
+      ]
+    },
+    {
+      "id": "open-weights-multimodal-edge-models-2026",
+      "slug": "lightweight-multimodal-ai-models-bring-offline-reasoning-to-smartphones",
+      "title": "Lightweight Multimodal AI Models Bring On-Device Reasoning to Budget Phones",
+      "seoTitle": "On-Device Multimodal AI Models Arrive on Budget Smartphones",
+      "seoDescription": "New 2B-parameter quantized multimodal models run real-time voice, vision, and translation offline on mid-range mobile processors.",
+      "keywords": ["on-device AI", "multimodal AI", "edge computing", "tech news"],
+      "category": "Tech",
+      "editions": ["india", "west", "global"],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire Tech Desk",
+      "publishedAt": "2026-12-22T01:20:00Z",
+      "updatedAt": "2026-12-22T01:20:00Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire Tech",
+      "sourceUrl": "",
+      "summary": "4-bit quantization and NPU compiler breakthroughs cut memory use below 1.4GB while keeping high accuracy.",
+      "keyTakeaways": [
+        "Sub-2B parameter models now handle camera-based document parsing and offline translation.",
+        "Battery drain during continuous voice assistant sessions dropped by 52% compared to last year.",
+        "Emerging markets with intermittent connectivity are expected to see rapid adoption."
+      ],
+      "body": [
+        "A new wave of compact multimodal AI models is bringing real-time vision, speech, and reasoning capabilities directly to mid-range and budget smartphones without requiring cloud connectivity.",
+        "Using 4-bit mixed-precision quantization and hardware-aware neural compiler optimizations, developers have compressed capable multimodal models into under 1.4GB of RAM—fitting comfortably alongside everyday mobile apps.",
+        "Telecom analysts highlight that offline voice translation and local document assistance could unlock AI productivity for hundreds of millions of users in regions with spotty mobile data coverage."
+      ]
+    },
+    {
+      "id": "un-maritime-autonomous-corridor-2026",
+      "slug": "international-maritime-body-approves-green-shipping-corridor-standards",
+      "title": "International Maritime Body Approves Zero-Emission Shipping Corridor Standards",
+      "seoTitle": "Global Maritime Body Approves Green Shipping Corridor Rules",
+      "seoDescription": "New international maritime rules standardize green methanol and ammonia bunkering across 24 major global container ports.",
+      "keywords": ["green shipping", "world news", "maritime trade", "global supply chain"],
+      "category": "World",
+      "editions": ["india", "west", "global"],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire World Desk",
+      "publishedAt": "2026-12-22T00:15:00Z",
+      "updatedAt": "2026-12-22T00:15:00Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire World",
+      "sourceUrl": "",
+      "summary": "Twenty-four major ports from Rotterdam to Mumbai and Los Angeles adopt unified clean-fuel safety protocols.",
+      "keyTakeaways": [
+        "Unified bunkering safety rules clear legal hurdles for dual-fuel container vessels.",
+        "Digital port-call optimization is projected to cut anchorage wait emissions by 18%.",
+        "Insurers will offer reduced hull premiums for corridor-certified fleets."
+      ],
+      "body": [
+        "Global shipping regulators have adopted unified safety and digital coordination standards for 24 major maritime ports, clearing a key obstacle for zero-emission container corridors.",
+        "Port authorities in Rotterdam, Singapore, Mumbai, and Los Angeles will share real-time berth scheduling data so vessels can adjust cruising speeds mid-ocean rather than idling outside congested harbors.",
+        "Logistics analysts say the combination of predictable bunkering rules and just-in-time arrivals will lower both fuel costs and port bottlenecks heading into next year."
+      ]
+    }
+  ]
+}

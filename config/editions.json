@@ -1,0 +1,43 @@
+{
+  "editions": [
+    {
+      "id": "india",
+      "name": "PulseWire India",
+      "shortName": "India",
+      "tagline": "Breaking India News, Economy, Tech & Cricket — Updated 24/7",
+      "domain": "https://pulsewire-india.pages.dev",
+      "language": "en-IN",
+      "region": "IN",
+      "timezone": "Asia/Kolkata",
+      "accentColor": "#f97316",
+      "categories": ["India", "Cricket", "Business", "Tech", "World", "Football"],
+      "defaultDescription": "24/7 AI-curated breaking news from India, Indian markets, technology, cricket, and global headlines affecting India."
+    },
+    {
+      "id": "west",
+      "name": "PulseWire West",
+      "shortName": "West",
+      "tagline": "US & Europe Breaking News, Markets, NFL, NBA & Football",
+      "domain": "https://pulsewire-west.pages.dev",
+      "language": "en-US",
+      "region": "US",
+      "timezone": "America/New_York",
+      "accentColor": "#2563eb",
+      "categories": ["US & Europe", "Football", "US Sports", "Business", "Tech", "World"],
+      "defaultDescription": "24/7 AI-curated news and sports from the United States, UK, and Europe—covering politics, markets, Premier League, Champions League, NBA, and NFL."
+    },
+    {
+      "id": "global",
+      "name": "PulseWire World",
+      "shortName": "World",
+      "tagline": "Global Breaking News & International Sports Desk",
+      "domain": "https://pulsewire-world.pages.dev",
+      "language": "en",
+      "region": "GLOBAL",
+      "timezone": "UTC",
+      "accentColor": "#dc2626",
+      "categories": ["World", "India", "US & Europe", "Business", "Tech", "Cricket", "Football", "US Sports"],
+      "defaultDescription": "Comprehensive 24/7 global news and international sports coverage powered by automated editorial intelligence."
+    }
+  ]
+}

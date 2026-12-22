@@ -1,0 +1,35 @@
+name: 24/7 Morning AI News & SEO Update
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC (06:30 AM IST / morning)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run AI News & SEO Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/agent-update.mjs
+
+      - name: Commit updated articles and static builds
+        run: |
+          git config user.name "PulseWire AI Bot"
+          git config user.email "bot@pulsewire.local"
+          git add data/articles.json dist/
+          git diff --cached --quiet || git commit -m "chore(news): automated morning AI news & SEO update"
+          git push

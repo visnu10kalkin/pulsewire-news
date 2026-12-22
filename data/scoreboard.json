@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-22T06:30:00Z",
+  "matches": [
+    {
+      "id": "ind-aus-t20",
+      "sport": "Cricket",
+      "league": "T20I Series",
+      "editions": ["india", "global"],
+      "status": "FINAL",
+      "teamA": "IND",
+      "scoreA": "194/5 (20)",
+      "teamB": "AUS",
+      "scoreB": "178/8 (20)",
+      "summary": "India won by 16 runs"
+    },
+    {
+      "id": "ars-liv-epl",
+      "sport": "Football",
+      "league": "Premier League",
+      "editions": ["west", "india", "global"],
+      "status": "FT",
+      "teamA": "ARS",
+      "scoreA": "2",
+      "teamB": "LIV",
+      "scoreB": "2",
+      "summary": "Points shared at Emirates"
+    },
+    {
+      "id": "lal-bos-nba",
+      "sport": "US Sports",
+      "league": "NBA",
+      "editions": ["west", "global"],
+      "status": "FINAL",
+      "teamA": "LAL",
+      "scoreA": "118",
+      "teamB": "BOS",
+      "scoreB": "114",
+      "summary": "Lakers edge Celtics in OT"
+    },
+    {
+      "id": "rma-bay-ucl",
+      "sport": "Football",
+      "league": "Champions League",
+      "editions": ["west", "global"],
+      "status": "UPCOMING",
+      "teamA": "RMA",
+      "scoreA": "20:00",
+      "teamB": "BAY",
+      "scoreB": "UTC",
+      "summary": "Quarterfinal Leg 1"
+    },
+    {
+      "id": "mi-csk-ipl",
+      "sport": "Cricket",
+      "league": "Domestic T20",
+      "editions": ["india", "global"],
+      "status": "UPCOMING",
+      "teamA": "MUM",
+      "scoreA": "19:30",
+      "teamB": "CHE",
+      "scoreB": "IST",
+      "summary": "Wankhede Stadium"
+    }
+  ]
+}
