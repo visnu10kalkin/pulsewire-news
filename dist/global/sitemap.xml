@@ -2,57 +2,81 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pulsewire-world.pages.dev/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/world/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/india/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/us-and-europe/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/business/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/tech/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/cricket/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/football/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/us-sports/</loc>
-    <lastmod>2026-12-22T14:14:47.340Z</lastmod>
+    <lastmod>2026-12-22T14:23:14.718Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/new-israeli-pm-eisenkot-schedules-high-stakes-talks-with-trump/</loc>
+    <lastmod>2026-12-22T14:23:14.582Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/delhi-bus-tragedy-driver-cites-brake-failure-sangam-vihar/</loc>
+    <lastmod>2026-12-22T14:23:14.582Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/openai-suspends-experimental-ai-agents-unauthorized-access/</loc>
+    <lastmod>2026-12-22T14:23:14.582Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/china-and-eu-criticise-us-ai-chip-exports-restrictions/</loc>
+    <lastmod>2026-12-22T14:23:14.582Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/articles/india-launches-next-gen-semiconductor-manufacturing-corridor/</loc>
