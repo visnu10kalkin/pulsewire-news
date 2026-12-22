@@ -23,8 +23,11 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install TTS & image dependencies
-        run: pip install edge-tts pillow
+      - name: Install ffmpeg & TTS dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install edge-tts pillow
 
       - name: Produce English & Hindi Shorts
         env:
