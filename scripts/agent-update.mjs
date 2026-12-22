@@ -91,7 +91,7 @@ Return a JSON array of objects. Each object MUST have:
 - "keyTakeaways": array of 3 concise bullet strings
 - "body": array of 3 original, well-written journalistic paragraphs (do not copy-paste raw feed text verbatim)`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
   const res = await fetch(endpoint, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -110,7 +110,10 @@ Return a JSON array of objects. Each object MUST have:
   }
 
   const json = await res.json();
-  const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text || "[]";
+  const rawText = (json?.candidates?.[0]?.content?.parts?.[0]?.text || "[]")
+    .replace(/^```(?:json)?\s*/i, "")
+    .replace(/\s*```$/i, "")
+    .trim();
   const parsed = JSON.parse(rawText);
   return Array.isArray(parsed) ? parsed : [];
 }
