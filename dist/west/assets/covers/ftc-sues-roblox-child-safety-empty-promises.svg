@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0764" />
+      <stop offset="100%" stop-color="#9333ea" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <circle cx="1060" cy="110" r="240" fill="rgba(255,255,255,0.06)" />
+  <circle cx="1120" cy="540" r="180" fill="rgba(255,255,255,0.05)" />
+  <rect x="72" y="72" width="220" height="44" rx="8" fill="rgba(255,255,255,0.18)" />
+  <text x="182" y="101" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2">TECH &amp; AI</text>
+  <text x="72" y="290" fill="#ffffff" font-family="Georgia, serif" font-size="48" font-weight="700">US FTC Sues Roblox and CEO Over</text>
+  <text x="72" y="352" fill="#ffffff" font-family="Georgia, serif" font-size="48" font-weight="700">Alleged Child Safety Failures</text>
+  <text x="72" y="560" fill="rgba(255,255,255,0.85)" font-family="Arial, sans-serif" font-size="24" font-weight="600">PulseWire West • 24/7 Automated Newsroom</text>
+</svg>

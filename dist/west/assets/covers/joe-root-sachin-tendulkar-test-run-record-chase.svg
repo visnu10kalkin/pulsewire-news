@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#16a34a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <circle cx="1060" cy="110" r="240" fill="rgba(255,255,255,0.06)" />
+  <circle cx="1120" cy="540" r="180" fill="rgba(255,255,255,0.05)" />
+  <rect x="72" y="72" width="220" height="44" rx="8" fill="rgba(255,255,255,0.18)" />
+  <text x="182" y="101" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2">CRICKET WIRE</text>
+  <text x="72" y="290" fill="#ffffff" font-family="Georgia, serif" font-size="48" font-weight="700">Catching Sachin: When Will Joe</text>
+  <text x="72" y="352" fill="#ffffff" font-family="Georgia, serif" font-size="48" font-weight="700">Root Break the All-Time Test Run</text>
+  <text x="72" y="414" fill="#ffffff" font-family="Georgia, serif" font-size="48" font-weight="700">Record?</text>
+  <text x="72" y="560" fill="rgba(255,255,255,0.85)" font-family="Arial, sans-serif" font-size="24" font-weight="600">PulseWire West • 24/7 Automated Newsroom</text>
+</svg>

@@ -33,8 +33,13 @@ function parseRssItems(xml, sourceName, region) {
     const description = stripTags((raw.match(/<description[^>]*>([\s\S]*?)<\/description>/i) || [])[1] || "");
     const link = stripTags((raw.match(/<link[^>]*>([\s\S]*?)<\/link>/i) || [])[1] || "");
     const pubDate = stripTags((raw.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/i) || [])[1] || "");
+    const imgMatch =
+      raw.match(/<media:(?:content|thumbnail)[^>]+url=["']([^"']+)["']/i) ||
+      raw.match(/<enclosure[^>]+type=["']image\/[^"']+["'][^>]+url=["']([^"']+)["']/i) ||
+      raw.match(/<img[^>]+src=["']([^"']+)["']/i);
+    const imageUrl = imgMatch && /^https?:\/\//i.test(imgMatch[1]) ? imgMatch[1] : "";
     if (title) {
-      items.push({ sourceName, region, title, description: description.slice(0, 320), link, pubDate });
+      items.push({ sourceName, region, title, description: description.slice(0, 320), link, pubDate, imageUrl });
     }
   }
   return items;
@@ -88,6 +93,7 @@ Return a JSON array of objects. Each object MUST have:
 - "featured": boolean
 - "author": string (e.g. "PulseWire AI Desk")
 - "summary": 1-2 sentence lead summary
+- "imageUrl": copy the matching source item's imageUrl if present, or ""
 - "keyTakeaways": array of 3 concise bullet strings
 - "body": array of 3 original, well-written journalistic paragraphs (do not copy-paste raw feed text verbatim)`;
 
@@ -194,6 +200,7 @@ async function main() {
       readingTime: "3 min read",
       sourceName: "PulseWire AI Editorial",
       sourceUrl: "",
+      imageUrl: typeof item.imageUrl === "string" && /^https?:\/\//i.test(item.imageUrl) ? item.imageUrl : "",
       summary: item.summary,
       keyTakeaways: Array.isArray(item.keyTakeaways) ? item.keyTakeaways : [],
       body: Array.isArray(item.body) ? item.body : [item.summary]

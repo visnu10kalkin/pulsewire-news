@@ -99,6 +99,7 @@ function renderHeader(edition, basePath = "", showSearch = true) {
                 </label>`
               : `<a class="btn-icon" href="${basePath}index.html">All Stories</a>`
           }
+          <a class="btn-icon" href="${basePath}pulsewire-news/">Topics</a>
           <a class="btn-icon" href="${basePath}rss.xml">RSS</a>
           <button id="themeToggle" class="btn-icon" type="button">Dark</button>
         </div>
@@ -121,6 +122,7 @@ function renderFooter(edition, allEditions, basePath = "") {
         </div>
         <div class="footer-links">
           ${editionLinks}
+          <a href="${basePath}pulsewire-news/">PulseWire News &amp; Keywords</a>
           <a href="${basePath}sitemap.xml">Sitemap</a>
           <a href="${basePath}rss.xml">RSS Feed</a>
         </div>
@@ -129,10 +131,11 @@ function renderFooter(edition, allEditions, basePath = "") {
   `;
 }
 
-function renderHead({ title, description, keywords = [], canonicalUrl, edition, basePath = "", jsonLd = null, ogType = "website" }) {
+function renderHead({ title, description, keywords = [], canonicalUrl, edition, basePath = "", jsonLd = null, ogType = "website", ogImage = "" }) {
   const ldScript = jsonLd
     ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
     : "";
+  const resolvedOgImage = ogImage || `${edition.domain}/assets/covers/default.svg`;
 
   return `<!DOCTYPE html>
 <html lang="${escHtml(edition.language)}">
@@ -153,16 +156,81 @@ function renderHead({ title, description, keywords = [], canonicalUrl, edition, 
   <meta property="og:title" content="${escHtml(title)}" />
   <meta property="og:description" content="${escHtml(description)}" />
   <meta property="og:url" content="${escHtml(canonicalUrl)}" />
+  <meta property="og:image" content="${escHtml(resolvedOgImage)}" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escHtml(title)}" />
   <meta name="twitter:description" content="${escHtml(description)}" />
+  <meta name="twitter:image" content="${escHtml(resolvedOgImage)}" />
 
   <style>:root { --accent: ${escHtml(edition.accentColor)}; }</style>
   <link rel="stylesheet" href="${basePath}assets/styles.css" />
   ${ldScript}
 </head>`;
+}
+
+const CATEGORY_THEMES = {
+  India: { bg1: "#7c2d12", bg2: "#ea580c", label: "INDIA DESK" },
+  Cricket: { bg1: "#064e3b", bg2: "#16a34a", label: "CRICKET WIRE" },
+  Football: { bg1: "#14532d", bg2: "#0d9488", label: "FOOTBALL" },
+  "US Sports": { bg1: "#1e1b4b", bg2: "#4f46e5", label: "US SPORTS" },
+  "US & Europe": { bg1: "#1e3a8a", bg2: "#2563eb", label: "WEST DESK" },
+  Business: { bg1: "#0f172a", bg2: "#0284c7", label: "MARKETS" },
+  Tech: { bg1: "#3b0764", bg2: "#9333ea", label: "TECH & AI" },
+  World: { bg1: "#450a0a", bg2: "#dc2626", label: "WORLD WIRE" }
+};
+
+function wrapLines(text = "", maxChars = 34, maxLines = 3) {
+  const words = String(text).split(/\s+/).filter(Boolean);
+  const lines = [];
+  let current = "";
+  for (const w of words) {
+    if ((current + " " + w).trim().length <= maxChars) {
+      current = (current + " " + w).trim();
+    } else {
+      if (current) lines.push(current);
+      current = w;
+      if (lines.length === maxLines - 1) break;
+    }
+  }
+  if (current && lines.length < maxLines) lines.push(current);
+  return lines;
+}
+
+function buildCoverSvg(article, edition) {
+  const theme = CATEGORY_THEMES[article.category] || { bg1: "#0f172a", bg2: edition.accentColor || "#dc2626", label: "NEWS" };
+  const lines = wrapLines(article.title, 32, 3);
+  const textEls = lines
+    .map(
+      (line, idx) =>
+        `<text x="72" y="${290 + idx * 62}" fill="#ffffff" font-family="Georgia, serif" font-size="48" font-weight="700">${escXml(line)}</text>`
+    )
+    .join("\n  ");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${theme.bg1}" />
+      <stop offset="100%" stop-color="${theme.bg2}" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <circle cx="1060" cy="110" r="240" fill="rgba(255,255,255,0.06)" />
+  <circle cx="1120" cy="540" r="180" fill="rgba(255,255,255,0.05)" />
+  <rect x="72" y="72" width="220" height="44" rx="8" fill="rgba(255,255,255,0.18)" />
+  <text x="182" y="101" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2">${escXml(theme.label)}</text>
+  ${textEls}
+  <text x="72" y="560" fill="rgba(255,255,255,0.85)" font-family="Arial, sans-serif" font-size="24" font-weight="600">${escXml(edition.name)} • 24/7 Automated Newsroom</text>
+</svg>`;
+}
+
+function renderArticleImage(article, basePath, className = "card-thumb", loading = "lazy") {
+  const localCover = `${basePath}assets/covers/${escHtml(article.slug)}.svg`;
+  if (article.imageUrl && /^https?:\/\//i.test(article.imageUrl)) {
+    return `<img class="${className}" src="${escHtml(article.imageUrl)}" alt="${escHtml(article.title)}" loading="${loading}" width="1200" height="630" onerror="this.onerror=null;this.src='${localCover}';" />`;
+  }
+  return `<img class="${className}" src="${localCover}" alt="${escHtml(article.title)}" loading="${loading}" width="1200" height="630" />`;
 }
 
 function buildHomepage(edition, allEditions, articles, matches) {
@@ -249,7 +317,7 @@ function buildHomepage(edition, allEditions, articles, matches) {
     .map(
       (a) => `
       <article class="article-card" data-article-card data-category="${escHtml(a.category)}">
-        <div class="card-banner"></div>
+        <a href="articles/${escHtml(a.slug)}/">${renderArticleImage(a, "", "card-thumb", "lazy")}</a>
         <div class="card-content">
           <div class="card-cat">${escHtml(a.category)}</div>
           <h3><a href="articles/${escHtml(a.slug)}/">${escHtml(a.title)}</a></h3>
@@ -305,9 +373,10 @@ function buildHomepage(edition, allEditions, articles, matches) {
     </section>
     <p id="emptyState" class="hidden" style="padding: 24px 0; color: var(--text-muted);">No matching stories found for your filter.</p>
     <div class="section-head">
-      <h2>Dedicated SEO Category Hubs</h2>
+      <h2>Dedicated SEO Category Hubs &amp; Keyword Index</h2>
     </div>
     <nav class="cat-nav" style="padding-bottom: 32px;" aria-label="Category pages">
+      <a class="cat-pill" href="pulsewire-news/">PulseWire News &amp; Keywords</a>
       ${catLinks}
     </nav>
   </main>
@@ -319,11 +388,16 @@ function buildHomepage(edition, allEditions, articles, matches) {
 
 function buildArticlePage(edition, allEditions, article, related) {
   const canonicalUrl = `${edition.domain}/articles/${article.slug}/`;
+  const ogImage =
+    article.imageUrl && /^https?:\/\//i.test(article.imageUrl)
+      ? article.imageUrl
+      : `${edition.domain}/assets/covers/${article.slug}.svg`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
     headline: article.seoTitle || article.title,
     description: article.seoDescription || article.summary,
+    image: [ogImage],
     datePublished: article.publishedAt,
     dateModified: article.updatedAt || article.publishedAt,
     articleSection: article.category,
@@ -388,7 +462,8 @@ function buildArticlePage(edition, allEditions, article, related) {
     edition,
     basePath: "../../",
     jsonLd,
-    ogType: "article"
+    ogType: "article",
+    ogImage
   })}
 <body>
   ${renderEditionBar(edition, allEditions, "../../")}
@@ -409,6 +484,7 @@ function buildArticlePage(edition, allEditions, article, related) {
         <span>•</span>
         <span>${escHtml(article.readingTime)}</span>
       </div>
+      ${renderArticleImage(article, "../../", "article-hero-img", "eager")}
       ${takeawaysHtml}
       <div class="article-prose">
         ${bodyHtml}
@@ -472,10 +548,129 @@ function buildCategoryPage(edition, allEditions, category, catArticles) {
 </html>`;
 }
 
+function buildPulseWireHubPage(edition, allEditions, articles) {
+  const canonicalUrl = `${edition.domain}/pulsewire-news/`;
+  const keywordCounts = new Map();
+  for (const a of articles) {
+    for (const kw of a.keywords || []) {
+      const clean = String(kw).trim();
+      if (clean) keywordCounts.set(clean, (keywordCounts.get(clean) || 0) + 1);
+    }
+  }
+  const brandKeywords = [
+    "PulseWire News",
+    `PulseWire ${edition.shortName}`,
+    "PulseWire India",
+    "PulseWire West",
+    "PulseWire World",
+    "latest breaking news today",
+    "live world news",
+    "today sports news and scores",
+    ...Array.from(keywordCounts.keys())
+  ];
+  const uniqueKeywords = [...new Set(brandKeywords)];
+
+  const faqs = [
+    {
+      q: `What is ${edition.name} (PulseWire News)?`,
+      a: `${edition.name} is a 24/7 automated news and sports publication covering ${edition.categories.join(", ")} with daily morning updates.`
+    },
+    {
+      q: "How often is PulseWire News updated?",
+      a: "PulseWire News updates automatically every morning and continuously indexes breaking stories, sports results, and trending topics."
+    },
+    {
+      q: "Where can I read PulseWire India, West, and World editions?",
+      a: "You can switch directly between PulseWire India, PulseWire West (US & Europe news and sports), and PulseWire World from the top edition bar."
+    }
+  ];
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a }
+    }))
+  };
+
+  return `${renderHead({
+    title: `PulseWire News — Latest Breaking News, Sports & Trending Keywords | ${edition.name}`,
+    description: `Explore PulseWire News (${edition.shortName}): live trending topics, breaking headlines, sports updates, and daily news index.`,
+    keywords: uniqueKeywords.slice(0, 25),
+    canonicalUrl,
+    edition,
+    basePath: "../",
+    jsonLd: faqJsonLd
+  })}
+<body>
+  ${renderEditionBar(edition, allEditions, "../")}
+  ${renderHeader(edition, "../", false)}
+  <main class="container" style="padding-top: 24px;">
+    <div class="breadcrumb"><a href="../index.html">Home</a> / PulseWire News &amp; Keywords</div>
+    <div class="section-head">
+      <h1>PulseWire News — Trending Topics &amp; Keyword Index</h1>
+      <span>Updated ${escHtml(formatDate(articlesData.lastAgentRun, edition.timezone))}</span>
+    </div>
+    <p style="color: var(--text-muted); margin-bottom: 18px;">
+      <strong>${escHtml(edition.name)}</strong> is part of the global <strong>PulseWire News</strong> network—delivering 24/7 breaking news, business, technology, cricket, football, and US sports updates across India, the West, and worldwide.
+    </p>
+
+    <div class="section-head"><h2>Trending Search Keywords &amp; Topics</h2></div>
+    <div class="keyword-cloud">
+      ${uniqueKeywords
+        .map((kw) => {
+          const match = articles.find((a) => (a.keywords || []).some((k) => k.toLowerCase() === kw.toLowerCase()));
+          return match
+            ? `<a class="keyword-chip" href="../articles/${escHtml(match.slug)}/">${escHtml(kw)}</a>`
+            : `<a class="keyword-chip" href="../index.html">${escHtml(kw)}</a>`;
+        })
+        .join("")}
+    </div>
+
+    <div class="section-head"><h2>Latest PulseWire News Headlines (${articles.length})</h2></div>
+    <section class="articles-grid">
+      ${articles
+        .slice(0, 12)
+        .map(
+          (a) => `
+        <article class="article-card">
+          <a href="../articles/${escHtml(a.slug)}/">${renderArticleImage(a, "../", "card-thumb", "lazy")}</a>
+          <div class="card-content">
+            <div class="card-cat">${escHtml(a.category)}</div>
+            <h3><a href="../articles/${escHtml(a.slug)}/">${escHtml(a.title)}</a></h3>
+            <p>${escHtml(a.summary)}</p>
+          </div>
+        </article>`
+        )
+        .join("")}
+    </section>
+
+    <div class="section-head"><h2>About PulseWire News (FAQ)</h2></div>
+    <section class="faq-list">
+      ${faqs
+        .map(
+          (f) => `
+        <div class="faq-item">
+          <h3>${escHtml(f.q)}</h3>
+          <p>${escHtml(f.a)}</p>
+        </div>`
+        )
+        .join("")}
+    </section>
+  </main>
+  ${renderFooter(edition, allEditions, "../")}
+  <script src="../assets/app.js"></script>
+</body>
+</html>`;
+}
+
 function buildSitemap(edition, articles) {
   const now = new Date().toISOString();
   const urls = [
     { loc: `${edition.domain}/`, lastmod: now, changefreq: "hourly", priority: "1.0" },
+    { loc: `${edition.domain}/pulsewire-news/`, lastmod: now, changefreq: "hourly", priority: "0.95" },
     ...edition.categories.map((cat) => ({
       loc: `${edition.domain}/category/${slugifyCategory(cat)}/`,
       lastmod: now,
@@ -551,16 +746,27 @@ function buildAll() {
 
   for (const edition of editionsConfig.editions) {
     const outDir = path.join(DIST, edition.id);
-    ensureDir(path.join(outDir, "assets"));
+    ensureDir(path.join(outDir, "assets", "covers"));
     fs.writeFileSync(path.join(outDir, "assets/styles.css"), stylesCss);
     fs.writeFileSync(path.join(outDir, "assets/app.js"), appJs);
+    fs.writeFileSync(
+      path.join(outDir, "assets/covers/default.svg"),
+      buildCoverSvg({ title: edition.name, category: "World" }, edition)
+    );
 
     const edArticles = sortedArticles.filter((a) => (a.editions || []).includes(edition.id));
     const edMatches = (scoreboardData.matches || []).filter((m) => (m.editions || []).includes(edition.id));
 
     fs.writeFileSync(path.join(outDir, "index.html"), buildHomepage(edition, editionsConfig.editions, edArticles, edMatches));
 
+    ensureDir(path.join(outDir, "pulsewire-news"));
+    fs.writeFileSync(path.join(outDir, "pulsewire-news/index.html"), buildPulseWireHubPage(edition, editionsConfig.editions, edArticles));
+
     for (const article of edArticles) {
+      fs.writeFileSync(
+        path.join(outDir, "assets/covers", `${article.slug}.svg`),
+        buildCoverSvg(article, edition)
+      );
       const artDir = path.join(outDir, "articles", article.slug);
       ensureDir(artDir);
       const related = edArticles.filter((x) => x.slug !== article.slug).slice(0, 3);
