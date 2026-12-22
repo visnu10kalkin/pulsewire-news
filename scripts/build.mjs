@@ -143,6 +143,7 @@ function renderHead({ title, description, keywords = [], canonicalUrl, edition, 
   <meta name="description" content="${escHtml(description)}" />
   ${keywords.length ? `<meta name="keywords" content="${escHtml(keywords.join(", "))}" />` : ""}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="google-site-verification" content="9Siy78hhkwotxccq5BkAnLp6JuKOWIQMw3ywmv-DFs0" />
   <link rel="canonical" href="${escHtml(canonicalUrl)}" />
   <link rel="alternate" type="application/rss+xml" title="${escHtml(edition.name)} RSS" href="${escHtml(edition.domain)}/rss.xml" />
 
