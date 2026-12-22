@@ -116,8 +116,18 @@ Return a JSON array of objects. Each object MUST have:
           .replace(/^```(?:json)?\s*/i, "")
           .replace(/\s*```$/i, "")
           .trim();
-        const parsed = JSON.parse(rawText);
-        return Array.isArray(parsed) ? parsed : [];
+        const startIdx = rawText.indexOf("[");
+        const endIdx = rawText.lastIndexOf("]");
+        const sliced = startIdx !== -1 && endIdx > startIdx ? rawText.slice(startIdx, endIdx + 1) : rawText;
+        const cleaned = sliced.replace(/,\s*([}\]])/g, "$1");
+        try {
+          const parsed = JSON.parse(cleaned);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (parseErr) {
+          lastError = parseErr;
+          console.log(`[agent] ${model} returned malformed JSON (attempt ${attempt}), retrying...`);
+          continue;
+        }
       }
 
       const errText = await res.text();
