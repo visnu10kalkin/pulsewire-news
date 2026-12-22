@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pulsewire-india.pages.dev/sitemap.xml
+Sitemap: https://pulsewire-news-ad1.pages.dev/sitemap.xml
