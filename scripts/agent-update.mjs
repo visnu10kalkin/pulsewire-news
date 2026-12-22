@@ -91,31 +91,47 @@ Return a JSON array of objects. Each object MUST have:
 - "keyTakeaways": array of 3 concise bullet strings
 - "body": array of 3 original, well-written journalistic paragraphs (do not copy-paste raw feed text verbatim)`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.4,
-        responseMimeType: "application/json"
-      }
-    })
+  const models = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3-flash-preview"];
+  const bodyPayload = JSON.stringify({
+    contents: [{ parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.4,
+      responseMimeType: "application/json"
+    }
   });
 
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`Gemini API error ${res.status}: ${errText}`);
+  let lastError = null;
+  for (const model of models) {
+    for (let attempt = 1; attempt <= 2; attempt += 1) {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: bodyPayload
+      });
+
+      if (res.ok) {
+        const json = await res.json();
+        const rawText = (json?.candidates?.[0]?.content?.parts?.[0]?.text || "[]")
+          .replace(/^```(?:json)?\s*/i, "")
+          .replace(/\s*```$/i, "")
+          .trim();
+        const parsed = JSON.parse(rawText);
+        return Array.isArray(parsed) ? parsed : [];
+      }
+
+      const errText = await res.text();
+      lastError = new Error(`Gemini API (${model}) error ${res.status}: ${errText}`);
+      if (res.status === 503 || res.status === 429) {
+        console.log(`[agent] ${model} returned ${res.status} (attempt ${attempt}), retrying...`);
+        await new Promise((r) => setTimeout(r, attempt * 2500));
+        continue;
+      }
+      break;
+    }
   }
 
-  const json = await res.json();
-  const rawText = (json?.candidates?.[0]?.content?.parts?.[0]?.text || "[]")
-    .replace(/^```(?:json)?\s*/i, "")
-    .replace(/\s*```$/i, "")
-    .trim();
-  const parsed = JSON.parse(rawText);
-  return Array.isArray(parsed) ? parsed : [];
+  throw lastError || new Error("All Gemini models failed");
 }
 
 async function main() {
