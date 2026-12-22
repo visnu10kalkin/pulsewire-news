@@ -1,0 +1,47 @@
+name: Automated Daily YouTube Shorts (EN + HI)
+
+on:
+  schedule:
+    # Runs daily at 01:30 UTC (07:00 AM IST, right after the morning news update)
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+jobs:
+  produce-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install TTS & image dependencies
+        run: pip install edge-tts pillow
+
+      - name: Produce English & Hindi Shorts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/video-producer.py
+
+      - name: Upload to YouTube (if configured)
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY: ${{ vars.YOUTUBE_PRIVACY || 'private' }}
+        run: node scripts/youtube-upload.mjs
+
+      - name: Save rendered videos as downloadable artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: pulsewire-daily-shorts
+          path: output/videos/
+          retention-days: 7
