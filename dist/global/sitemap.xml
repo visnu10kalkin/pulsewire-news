@@ -2,63 +2,87 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pulsewire-world.pages.dev/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/pulsewire-news/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/world/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/india/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/us-and-europe/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/business/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/tech/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/cricket/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/football/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/category/us-sports/</loc>
-    <lastmod>2026-12-22T14:47:36.247Z</lastmod>
+    <lastmod>2026-12-23T01:49:29.607Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/six-medics-guilty-in-maradona-death-trial/</loc>
+    <lastmod>2026-12-23T01:49:29.478Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/ukraine-launches-new-domestic-ballistic-missile/</loc>
+    <lastmod>2026-12-23T01:49:29.478Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/abhishek-sharma-vaibhav-sooryavanshi-lead-india-win/</loc>
+    <lastmod>2026-12-23T01:49:29.478Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pulsewire-world.pages.dev/articles/spacex-makes-historic-double-catch-starship-rocket/</loc>
+    <lastmod>2026-12-23T01:49:29.478Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://pulsewire-world.pages.dev/articles/joe-root-sachin-tendulkar-test-run-record-chase/</loc>
