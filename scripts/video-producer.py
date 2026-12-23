@@ -86,6 +86,27 @@ Return ONLY a JSON object with keys "en" and "hi". Each must have:
     raise RuntimeError("Failed to generate broadcast scripts from Gemini")
 
 
+def build_fallback_srt(text, total_seconds=42.0):
+    chunks = [s.strip() for s in re.split(r"(?<=[.!?।])\s+", text.strip()) if s.strip()]
+    if not chunks:
+        return ""
+    step = max(2.0, total_seconds / len(chunks))
+    lines = []
+    t = 0.0
+    for idx, chunk in enumerate(chunks, 1):
+        start = t
+        end = t + step
+        t = end
+        def fmt(sec):
+            h = int(sec // 3600)
+            m = int((sec % 3600) // 60)
+            s = int(sec % 60)
+            ms = int((sec - int(sec)) * 1000)
+            return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+        lines.append(f"{idx}\n{fmt(start)} --> {fmt(end)}\n{chunk}\n")
+    return "\n".join(lines)
+
+
 async def synthesize_tts(text, voice, audio_path, srt_path):
     import edge_tts
 
@@ -95,9 +116,12 @@ async def synthesize_tts(text, voice, audio_path, srt_path):
         async for chunk in communicate.stream():
             if chunk["type"] == "audio":
                 f.write(chunk["data"])
-            elif chunk["type"] == "WordBoundary":
+            elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
                 submaker.feed(chunk)
-    srt_path.write_text(submaker.get_srt(), encoding="utf-8")
+    srt_text = (submaker.get_srt() or "").strip()
+    if not srt_text:
+        srt_text = build_fallback_srt(text)
+    srt_path.write_text(srt_text, encoding="utf-8")
 
 
 def download_image(url, dest_path):
@@ -157,20 +181,22 @@ def render_short(bg_img, overlay_png, audio_path, srt_path, out_mp4):
     if has_anchor:
         inputs.extend(["-loop", "1", "-i", str(ANCHOR_PATH)])
 
+    has_subs = srt_path.exists() and bool(srt_path.read_text(encoding="utf-8").strip())
     srt_escaped = str(srt_path).replace("\\", "/").replace(":", "\\:")
+    sub_filter = f",subtitles='{srt_escaped}':force_style='FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=3,MarginV=120'" if has_subs else ""
     if has_anchor:
         filter_complex = (
             "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
             "zoompan=z='min(zoom+0.0008,1.15)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920,setsar=1[bg];"
             "[3:v]scale=320:320:force_original_aspect_ratio=increase,crop=320:320[anc];"
             "[bg][anc]overlay=W-w-44:980[with_anc];"
-            f"[with_anc][1:v]overlay=0:0,subtitles='{srt_escaped}':force_style='FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=3,MarginV=120'[v]"
+            f"[with_anc][1:v]overlay=0:0{sub_filter}[v]"
         )
         audio_map = "2:a"
     else:
         filter_complex = (
             "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[bg];"
-            f"[bg][1:v]overlay=0:0,subtitles='{srt_escaped}':force_style='FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=3,MarginV=120'[v]"
+            f"[bg][1:v]overlay=0:0{sub_filter}[v]"
         )
         audio_map = "2:a"
 
