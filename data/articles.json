@@ -1,6 +1,160 @@
 {
-  "lastAgentRun": "2026-12-26T01:45:32.867Z",
+  "lastAgentRun": "2026-12-27T01:44:59.429Z",
   "articles": [
+    {
+      "id": "sundar-pichai-uses-gemini-before-ceo-meetings-1798335899430",
+      "slug": "sundar-pichai-uses-gemini-before-ceo-meetings",
+      "title": "How Google CEO Sundar Pichai Uses Gemini to Prepare for High-Stakes Executive Meetings",
+      "seoTitle": "Sundar Pichai Uses Gemini AI Before CEO Meetings",
+      "seoDescription": "Google CEO Sundar Pichai reveals how he leverages Gemini AI to research executive concerns, helping him foster deeper human connections during leadership talks.",
+      "keywords": [
+        "Sundar Pichai",
+        "Google Gemini AI",
+        "Tech leadership",
+        "AI business strategy"
+      ],
+      "category": "Tech",
+      "editions": [
+        "global",
+        "west",
+        "india"
+      ],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-27T01:44:59.429Z",
+      "updatedAt": "2026-12-27T01:44:59.429Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://static.toiimg.com/photo/msid-137065086,imgsize-561632.cms",
+      "summary": "Google Chief Executive Sundar Pichai has shared that he routinely consults Gemini AI ahead of meetings with other industry leaders to better understand their core priorities and concerns.",
+      "keyTakeaways": [
+        "Pichai uses Gemini to explore deep-seated business concerns of fellow CEOs.",
+        "He actively probes the AI for deeper insights when initial responses seem superficial.",
+        "The technique is designed to build more authentic, human connections in corporate settings."
+      ],
+      "body": [
+        "In an era where artificial intelligence is fundamentally transforming corporate operations, Google CEO Sundar Pichai has revealed a unique personal use case for the company's flagship AI model. Before stepping into high-stakes boardrooms or meeting with fellow chief executives, Pichai routinely queries Gemini to map out potential concerns and industry priorities.",
+        "According to Pichai, he pushes the AI beyond standard, superficial summaries by asking follow-up prompts that dissect complex leadership challenges. This rigorous preparation allows him to anticipate macroeconomic friction points and understand the unique viewpoints of his peers before dialogue even begins.",
+        "Industry commentators have praised the approach as a pragmatic showcase of dogfooding advanced enterprise AI tools. By bridging data-driven intelligence with interpersonal preparation, Pichai illustrates how modern leaders can harness machine learning to enhance authentic human leadership."
+      ]
+    },
+    {
+      "id": "hasina-returns-bangladesh-thanks-india-fears-no-death-1798335899430",
+      "slug": "hasina-returns-bangladesh-thanks-india-fears-no-death",
+      "title": "I Do Not Fear Death: Sheikh Hasina Prepares for Bangladesh Return and Thanks India",
+      "seoTitle": "Sheikh Hasina Expresses No Fear of Death, Thanks India",
+      "seoDescription": "Former Bangladesh Prime Minister Sheikh Hasina speaks out ahead of her planned return, expressing gratitude to India and stating she harbors no fear of death.",
+      "keywords": [
+        "Sheikh Hasina",
+        "Bangladesh politics",
+        "Hasina return",
+        "India Bangladesh relations"
+      ],
+      "category": "World",
+      "editions": [
+        "global",
+        "india"
+      ],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-27T01:44:59.429Z",
+      "updatedAt": "2026-12-27T01:44:59.429Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://static.toiimg.com/photo/msid-137071157,imgsize-1825260.cms",
+      "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has signaled her intention to return to her homeland, publicly expressing that she does not fear death while thanking India for its support.",
+      "keyTakeaways": [
+        "Sheikh Hasina confirmed her plans for a high-stakes return to Bangladesh.",
+        "She publicly expressed profound gratitude to India for asylum and diplomatic backing.",
+        "Her remarks come amid intense political transformations across South Asia."
+      ],
+      "body": [
+        "In a statement that has reverberated across South Asian diplomatic circles, former Bangladeshi Prime Minister Sheikh Hasina announced her preparations for a planned return to her home country. Hasina firmly stated that she harbors no fear of death despite the high-risk political environment awaiting her arrival.",
+        "During her remarks, Hasina took the opportunity to extend her heartfelt thanks to India for providing refuge and steady support during her prolonged stay abroad. Her relationship with New Delhi remains a cornerstone of regional geopolitical discourse as Bangladesh navigates its ongoing transitional phase.",
+        "Political analysts are closely monitoring the developments, as Hasina's potential homecoming could dramatically reshape domestic political alliances and challenge the ruling interim administration. Security agencies in the region are bracing for heightened tensions surrounding her anticipated travel schedule."
+      ]
+    },
+    {
+      "id": "shafali-verma-shines-india-t20i-win-south-africa-1798335899430",
+      "slug": "shafali-verma-shines-india-t20i-win-south-africa",
+      "title": "Shafali Verma's Brilliant Half-Century Leads India to T20I Series Opening Win Over South Africa",
+      "seoTitle": "Shafali Verma Shines as India Beats South Africa in T20I",
+      "seoDescription": "Shafali Verma stars with an unbeaten 61 to guide India to a five-wicket victory over South Africa, securing a 1-0 lead in the opening Women's T20I series clash.",
+      "keywords": [
+        "Shafali Verma",
+        "India vs South Africa",
+        "Women T20I cricket",
+        "Cricket news"
+      ],
+      "category": "Cricket",
+      "editions": [
+        "global",
+        "india"
+      ],
+      "featured": true,
+      "breaking": false,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-27T01:44:59.429Z",
+      "updatedAt": "2026-12-27T01:44:59.429Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://static.toiimg.com/photo/msid-137073390,imgsize-63284.cms",
+      "summary": "Opener Shafali Verma played a commanding, unbeaten innings to help India secure a comfortable five-wicket victory against South Africa in the opening Women's T20I match.",
+      "keyTakeaways": [
+        "Shafali Verma scored an unbeaten 61 off 45 deliveries to anchor the chase.",
+        "Richa Ghosh contributed a quickfire 26 off just 10 balls.",
+        "India restricted South Africa to 157/9, aided by clinical fielding and four run-outs."
+      ],
+      "body": [
+        "India kicked off their Women's T20I series against South Africa in dominant fashion, sealing a clinical five-wicket victory. Chasing a competitive target, the Indian batting lineup displayed composure and aggression, anchored brilliantly at the top by opener Shafali Verma.",
+        "Verma played a masterclass innings, remaining unbeaten on 61 off 45 balls to steer her side through crucial middle-overs pressure. Late-order fireworks from Richa Ghosh, who hammered 26 runs off a mere 10 deliveries, ensured that India comfortably crossed the finish line with overs to spare.",
+        "Earlier in the fixture, disciplined Indian bowling and sharp fielding restricted South Africa to 157/9 after a late-innings collapse. The win gives India a valuable 1-0 lead in the series, setting a confident tone for the upcoming encounters."
+      ]
+    },
+    {
+      "id": "israel-strikes-hezbollah-commander-tel-aviv-protests-1798335899430",
+      "slug": "israel-strikes-hezbollah-commander-tel-aviv-protests",
+      "title": "Israel Targets Top Hezbollah Commander as Anti-Government Protests Erupt in Tel Aviv",
+      "seoTitle": "Israel Strikes Hezbollah Commander Amid Tel Aviv Protests",
+      "seoDescription": "Israel targets a top Hezbollah commander in a major airstrike while violent anti-government protests break out across Tel Aviv, deepening political crisis.",
+      "keywords": [
+        "Israel Hezbollah airstrike",
+        "Tel Aviv protests",
+        "Gadi Eisenkot",
+        "Middle East conflict"
+      ],
+      "category": "World",
+      "editions": [
+        "global",
+        "west",
+        "india"
+      ],
+      "featured": true,
+      "breaking": true,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-27T01:44:59.429Z",
+      "updatedAt": "2026-12-27T01:44:59.429Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+      "summary": "The Israeli military launched a major airstrike targeting Hezbollah's top military commander, coinciding with massive domestic protests in Tel Aviv demanding government accountability.",
+      "keyTakeaways": [
+        "Airstrike marks a significant escalation under Prime Minister Gadi Eisenkot.",
+        "Hundreds of anti-government demonstrators clashed with riot police in Tel Aviv.",
+        "Flights in Beirut were suspended as regional tensions and street protests mounted."
+      ],
+      "body": [
+        "In one of the most significant military escalations since Prime Minister Gadi Eisenkot took office earlier this month, Israeli forces launched a precision air strike targeting Hezbollah's top military commander. The operation comes amid a volatile regional backdrop, with ongoing security concerns involving militant movements across Lebanon and heightened diplomatic anxiety.",
+        "Simultaneously, domestic unrest gripped Israel as hundreds of demonstrators broke through police barricades onto Tel Aviv's main highway. Riot police deployed stun grenades to control the surging crowds, with protesters shouting anti-government slogans and demanding immediate political changes amid the prolonged security crisis.",
+        "With international borders feeling the ripple effects, transportation hubs such as Beirut have suspended all outbound and inbound flights. Observers warn that the dual pressure of intensifying cross-border conflict and severe domestic civil unrest threatens to push the region into an unprecedented political standstill."
+      ]
+    },
     {
       "id": "pakistan-shuts-al-jazeera-office-reko-diq-coverage-1798249532867",
       "slug": "pakistan-shuts-al-jazeera-office-reko-diq-coverage",
