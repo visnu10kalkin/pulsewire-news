@@ -1,6 +1,157 @@
 {
-  "lastAgentRun": "2026-12-28T01:54:30.700Z",
+  "lastAgentRun": "2026-12-29T03:00:36.945Z",
   "articles": [
+    {
+      "id": "china-restricts-legged-robot-exports-1798513236945",
+      "slug": "china-restricts-legged-robot-exports",
+      "title": "China Imposes Strict Export Controls on 'Robot Dogs' and Advanced Legged Tech",
+      "seoTitle": "China Restricts Robot Dog Exports",
+      "seoDescription": "China enacts new national security export controls on advanced legged robots, robot dogs, and related mechanical components.",
+      "keywords": [
+        "China export controls",
+        "robot dogs",
+        "legged robots",
+        "national security"
+      ],
+      "category": "Tech",
+      "editions": [
+        "global",
+        "india"
+      ],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-29T03:00:36.945Z",
+      "updatedAt": "2026-12-29T03:00:36.945Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://static.toiimg.com/photo/msid-137125891,imgsize-49248.cms",
+      "summary": "Beijing has implemented mandatory export licensing for advanced legged robots and critical components, citing national security imperatives.",
+      "keyTakeaways": [
+        "China officially restricts exports of legged robots and associated components.",
+        "New regulations require specialized licenses for manufacturers and exporters.",
+        "The move is driven by military and national security considerations."
+      ],
+      "body": [
+        "In a move aimed at safeguarding national security, China has instituted rigorous export restrictions on advanced legged robots, commonly referred to as robot dogs. Effective immediately, exporters must secure official licenses before shipping these sophisticated machines abroad.",
+        "The regulatory framework covers a wide array of robotic hardware, including specialized joints, dexterous manipulation hands, and multi-legged mobility systems. While certain bipedal configurations may see exemptions, heavy-duty robotic tech faces strict oversight.",
+        "Industry analysts expect the new policy to disrupt international supply chains for robotics research and commercial deployment. The restriction highlights the growing intersection between advanced automation and geopolitical security."
+      ]
+    },
+    {
+      "id": "singapore-charges-megaspeed-nvidia-scandal-1798513236945",
+      "slug": "singapore-charges-megaspeed-nvidia-scandal",
+      "title": "Singapore First to Charge Megaspeed in High-Profile Nvidia Chip Smuggling Scandal",
+      "seoTitle": "Singapore Charges Megaspeed in Nvidia Scandal",
+      "seoDescription": "Singapore becomes the first jurisdiction to formally charge Megaspeed over alleged Nvidia chip smuggling and related executive misconduct.",
+      "keywords": [
+        "Singapore",
+        "Nvidia chip scandal",
+        "Megaspeed",
+        "tech smuggling"
+      ],
+      "category": "Business",
+      "editions": [
+        "global"
+      ],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-29T03:00:36.945Z",
+      "updatedAt": "2026-12-29T03:00:36.945Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "summary": "Authorities in Singapore have initiated criminal charges against Megaspeed amid an ongoing investigation into illicit Nvidia semiconductor smuggling operations.",
+      "keyTakeaways": [
+        "Megaspeed becomes the primary target of criminal charges in Singapore.",
+        "The probe centers around unauthorized semiconductor smuggling and corporate governance.",
+        "The case involves complex international logistics and high-stakes tech supply chains."
+      ],
+      "body": [
+        "Regulatory and law enforcement agencies in Singapore have taken unprecedented legal action by charging Megaspeed in connection with a major semiconductor smuggling ring. The firm has faced mounting scrutiny over the diversion of advanced Nvidia hardware.",
+        "Investigators are examining intricate supply chain loops designed to bypass international trade restrictions. The scandal has also drawn attention to corporate governance and executive oversight within the tech sector.",
+        "As global regulators crack down on illicit hardware transfers, this landmark prosecution is expected to set a precedent for cross-border enforcement in high-tech industries."
+      ]
+    },
+    {
+      "id": "zelenskyy-hails-ukrainian-ballistic-missile-strike-1798513236945",
+      "slug": "zelenskyy-hails-ukrainian-ballistic-missile-strike",
+      "title": "Zelenskyy Praises Historic Long-Range Strike Using Entirely Domestic Ukrainian Missiles",
+      "seoTitle": "Zelenskyy Hails Domestic Missile Strike",
+      "seoDescription": "Ukrainian leadership celebrates a major milestone after successfully deploying home-made ballistic and cruise missiles in combat operations.",
+      "keywords": [
+        "Zelenskyy",
+        "Ukraine missiles",
+        "ballistic weapons",
+        "conflict update"
+      ],
+      "category": "World",
+      "editions": [
+        "global",
+        "west"
+      ],
+      "featured": false,
+      "breaking": false,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-29T03:00:36.945Z",
+      "updatedAt": "2026-12-29T03:00:36.945Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "summary": "Ukrainian President Volodymyr Zelenskyy confirmed the operational success of the nation's domestically engineered ballistic and cruise missiles in recent strikes.",
+      "keyTakeaways": [
+        "Ukraine successfully operationalizes indigenous ballistic and cruise missile technology.",
+        "President Zelenskyy praises the milestone achieved before year's end.",
+        "The development marks a significant step toward domestic defense self-reliance."
+      ],
+      "body": [
+        "Ukraine has reached a critical defense milestone, with President Volodymyr Zelenskyy confirming the successful combat deployment of domestically manufactured ballistic and cruise missiles. The achievement fulfills a primary strategic goal set by military leadership for the year.",
+        "The capability to produce and deploy long-range strike systems independently reduces Kyiv's absolute reliance on foreign military arsenals. Analysts note this shift enhances tactical flexibility on the front lines.",
+        "International defense observers have commended the rapid advancement of Ukraine's defense manufacturing sector under wartime conditions. The successful deployment signals a new phase in regional deterrence."
+      ]
+    },
+    {
+      "id": "trump-rejects-ai-chip-exports-bill-1798513236945",
+      "slug": "trump-rejects-ai-chip-exports-bill",
+      "title": "Trump Declines to Sign Strict AI Chip Export Limits Bill Over China Trade Concerns",
+      "seoTitle": "Trump Won't Sign AI Chip Export Bill",
+      "seoDescription": "Donald Trump declines to sign a bill imposing tight limits on AI chip exports, warning it could severely damage trade relations with China.",
+      "keywords": [
+        "Trump",
+        "AI chip exports",
+        "China trade",
+        "technology policy"
+      ],
+      "category": "Tech",
+      "editions": [
+        "global",
+        "west"
+      ],
+      "featured": true,
+      "breaking": true,
+      "author": "PulseWire AI Desk",
+      "publishedAt": "2026-12-29T03:00:36.945Z",
+      "updatedAt": "2026-12-29T03:00:36.945Z",
+      "readingTime": "3 min read",
+      "sourceName": "PulseWire AI Editorial",
+      "sourceUrl": "",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "summary": "President-elect Trump announced he will allow the AI chip export restrictions bill to move forward without his signature, citing potential trade strains with Beijing.",
+      "keyTakeaways": [
+        "Trump refuses to formally sign the restrictive AI chip legislation.",
+        "The bill aims to tighten constraints on semiconductor exports to foreign adversaries.",
+        "Concerns remain regarding the impact on bilateral commerce with China."
+      ],
+      "body": [
+        "In a decisive policy move, Donald Trump has stated that he will withhold his signature from a newly proposed legislative measure enforcing strict limits on AI chip exports. While allowing the bill to pass without his official endorsement, Trump expressed strong reservations about the potential fallout.",
+        "The legislation has sparked intense debate among industry leaders and lawmakers, balancing national security measures against the economic realities of global trade. Critics argue that over-regulation could hamper domestic semiconductor innovation.",
+        "As markets digest the development, tech giants are re-evaluating supply chain strategies to adapt to evolving geopolitical boundaries. The compromise underscores the delicate balance Washington faces in regulating critical technologies."
+      ]
+    },
     {
       "id": "manchester-united-crystal-palace-premier-league-action-1798422870701",
       "slug": "manchester-united-crystal-palace-premier-league-action",
