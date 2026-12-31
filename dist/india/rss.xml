@@ -5,7 +5,23 @@
     <link>https://pulsewire-news-ad1.pages.dev/</link>
     <description>24/7 AI-curated breaking news from India, Indian markets, technology, cricket, and global headlines affecting India.</description>
     <language>en-IN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:49:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:46:23 GMT</lastBuildDate>
+    <item>
+      <title>Centre Constitutes New Delimitation Commission with CEC as Ex Officio Member</title>
+      <link>https://pulsewire-news-ad1.pages.dev/articles/centre-constitutes-delimitation-commission-cec/</link>
+      <guid>https://pulsewire-news-ad1.pages.dev/articles/centre-constitutes-delimitation-commission-cec/</guid>
+      <pubDate>Thu, 31 Dec 2026 01:46:23 GMT</pubDate>
+      <category>India</category>
+      <description>The Indian government officially constitutes a new delimitation commission, with Chief Election Commissioner Gyanesh Kumar serving as an ex officio member.</description>
+    </item>
+    <item>
+      <title>Anthropic Catches SpaceX Secretly Using Claude to Train Grok AI</title>
+      <link>https://pulsewire-news-ad1.pages.dev/articles/spacex-used-claude-to-train-grok/</link>
+      <guid>https://pulsewire-news-ad1.pages.dev/articles/spacex-used-claude-to-train-grok/</guid>
+      <pubDate>Thu, 31 Dec 2026 01:46:23 GMT</pubDate>
+      <category>Tech</category>
+      <description>Elon Musk&apos;s SpaceX reportedly used Anthropic&apos;s Claude to train the Grok chatbot for over a year, prompting complaints and restricted access.</description>
+    </item>
     <item>
       <title>Two Truckers Rescued Alive After Four Days Buried Under Snow in Ladakh as Avalanche Toll Hits 25</title>
       <link>https://pulsewire-news-ad1.pages.dev/articles/ladakh-avalanche-rescue-two-truckers/</link>
@@ -229,22 +245,6 @@
       <pubDate>Tue, 22 Dec 2026 03:50:00 GMT</pubDate>
       <category>Football</category>
       <description>Arsenal and Liverpool trade goals in a high-intensity 2-2 Premier League draw at the Emirates, keeping the top of the table separated by two points.</description>
-    </item>
-    <item>
-      <title>Global Central Banks Complete Cross-Border Instant Settlement Pilot</title>
-      <link>https://pulsewire-news-ad1.pages.dev/articles/central-banks-complete-cross-border-instant-settlement-pilot/</link>
-      <guid>https://pulsewire-news-ad1.pages.dev/articles/central-banks-complete-cross-border-instant-settlement-pilot/</guid>
-      <pubDate>Tue, 22 Dec 2026 02:40:00 GMT</pubDate>
-      <category>Business</category>
-      <description>Major central banks across Asia, Europe, and North America successfully test sub-10-second cross-border wholesale payments.</description>
-    </item>
-    <item>
-      <title>Lightweight Multimodal AI Models Bring On-Device Reasoning to Budget Phones</title>
-      <link>https://pulsewire-news-ad1.pages.dev/articles/lightweight-multimodal-ai-models-bring-offline-reasoning-to-smartphones/</link>
-      <guid>https://pulsewire-news-ad1.pages.dev/articles/lightweight-multimodal-ai-models-bring-offline-reasoning-to-smartphones/</guid>
-      <pubDate>Tue, 22 Dec 2026 01:20:00 GMT</pubDate>
-      <category>Tech</category>
-      <description>New 2B-parameter quantized multimodal models run real-time voice, vision, and translation offline on mid-range mobile processors.</description>
     </item>
   </channel>
 </rss>
